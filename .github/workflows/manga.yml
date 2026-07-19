@@ -1,4 +1,4 @@
-name: Manga Translation Worker
+Name: Manga Translation Worker
 
 run-name: "manga-job-${{ github.event.inputs.job_id }}"
 
@@ -76,7 +76,7 @@ jobs:
           API_HASH: ${{ secrets.API_HASH }}
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           REPO_NAME: ${{ github.repository }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.WORKER_GITHUB_PAT }}
           CUSTOM_OPENAI_API_BASE: ${{ secrets.CUSTOM_OPENAI_API_BASE }}
           CUSTOM_OPENAI_MODEL: ${{ secrets.CUSTOM_OPENAI_MODEL }}
           CUSTOM_OPENAI_API_KEY: ${{ secrets.CUSTOM_OPENAI_API_KEY }}
